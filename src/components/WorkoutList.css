@@ -1,0 +1,21 @@
+.workout-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+.cards-grid {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 1rem;
+}
+.state-msg {
+  color: var(--muted);
+  padding: 1rem;
+  text-align: center;
+}
+.state-msg.error {
+  color: #f87171;
+}

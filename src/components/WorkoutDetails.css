@@ -1,0 +1,41 @@
+.workout-details {
+  background: var(--surface);
+  border: 1px solid var(--surface-2);
+  border-radius: 14px;
+  padding: 1.25rem;
+  position: sticky;
+  top: 1rem;
+}
+.workout-details.empty {
+  color: var(--muted);
+}
+.workout-details h2 {
+  margin-top: 0;
+  color: var(--accent);
+}
+.calorias {
+  color: var(--muted);
+}
+.calorias strong {
+  color: var(--cardio);
+  font-size: 1.3rem;
+}
+.exercise-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+.exercise-item {
+  display: flex;
+  justify-content: space-between;
+  background: var(--surface-2);
+  padding: 0.5rem 0.75rem;
+  border-radius: 8px;
+}
+.exercise-reps {
+  color: var(--accent);
+  font-weight: 600;
+}
